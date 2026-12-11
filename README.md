@@ -4,7 +4,7 @@ Repositorio de trabajo desarrollado durante el **Servicio Social** en el program
 
 > **Versión completa, ejecutada y consolidada en el portafolio principal:**
 > - **Notebook completo (German Credit + HMEQ, XGBoost + Random Forest, SHAP + LIME, Shapiro-Wilk / Friedman / Nemenyi):**  
->   [`13_Credit_Risk_Balancing_Interpretability.ipynb`](https://github.com/fabianalexisbernabecruz-code/portafolio-actuaria-unam/blob/main/13_Credit_Risk_Balancing_Interpretability.ipynb)
+>   [`12_Credit_Risk_Balancing_Interpretability.ipynb`](https://github.com/fabianalexisbernabecruz-code/portafolio-actuaria-unam/blob/main/12_Credit_Risk_Balancing_Interpretability.ipynb)
 > - **Artículo / Reporte técnico en PDF:**  
 >   [`Balancing_and_Interpretability_in_Credit_Risk.pdf`](https://github.com/fabianalexisbernabecruz-code/portafolio-actuaria-unam/blob/main/investigacion/Balancing_and_Interpretability_in_Credit_Risk.pdf)
 
